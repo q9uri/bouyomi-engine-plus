@@ -20,7 +20,7 @@ pydantic==2.11.3
 pydantic-core==2.33.1
 pyinstaller==6.14.2
 pyinstaller-hooks-contrib==2025.5
-kabosu_core @ git+https://github.com/q9uri/kabosu-core@bf95fc6f227cabbb0e38220f32dc9da7fffdd38c
+kabosu_plus @ git+https://github.com/q9uri/kabosu-plus@d5795863451c229d9bba88cea0b1f3e423e88158
 python-multipart==0.0.20
 pywin32-ctypes==0.2.3 ; sys_platform == 'win32'
 pyworld==0.3.5

@@ -49,7 +49,7 @@ pycparser==2.22
 pydantic==2.11.3
 pydantic-core==2.33.1
 pygments==2.19.1
-kabosu_core @ git+https://github.com/q9uri/kabosu-core@bf95fc6f227cabbb0e38220f32dc9da7fffdd38c
+kabosu_plus @ git+https://github.com/q9uri/kabosu-plus@d5795863451c229d9bba88cea0b1f3e423e88158
 pyparsing==3.2.3
 pytest==8.3.5
 python-multipart==0.0.20

@@ -9,7 +9,7 @@ from pathlib import Path
 from typing import Any, Final, TypeVar
 from uuid import UUID, uuid4
 
-import kabosu_core
+import kabosu_plus
 import jpreprocess
 from pydantic import TypeAdapter
 
@@ -218,7 +218,7 @@ class UserDictionary:
                 raise RuntimeError("辞書のコンパイル時にエラーが発生しました。")
 
             # コンパイル済み辞書の読み込み
-            kabosu_core.update_global_jtalk_with_user_dict(
+            kabosu_plus.update_global_jtalk_with_user_dict(
                 str(tmp_compiled_path.resolve(strict=True))
             )  # NOTE: resolveによりコンパイル実行時でも相対パスを正しく認識できる
 

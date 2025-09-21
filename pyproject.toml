@@ -1,6 +1,6 @@
 [project]
 name = "voicevox_engine"
-version = "0.24.0" # TODO: できればversionを自動管理する
+version = "0.2.0" # TODO: できればversionを自動管理する
 requires-python = "==3.11.9"
 dependencies = [
   "annotated-types==0.7.0",
@@ -13,7 +13,7 @@ dependencies = [
   "h11==0.14.0",
   "idna==3.10",
   "jinja2==3.1.6", # NOTE: required by fastapi.templating.Jinja2Templates (fastapi-slim's unmanaged dependency)
-  "kabosu-core",
+  "kabosu-plus",
   "kanalizer==0.1.1",
   "markupsafe==3.0.2",
   "numpy==1.26.4",
@@ -40,7 +40,7 @@ dependencies = [
 default-groups = []
 
 [tool.uv.sources]
-kabosu-core = { git = "https://github.com/q9uri/kabosu-core", rev = "bf95fc6f227cabbb0e38220f32dc9da7fffdd38c" }
+kabosu-plus = { git = "https://github.com/q9uri/kabosu-plus", rev = "d5795863451c229d9bba88cea0b1f3e423e88158" }
 
 [dependency-groups]
 build = ["pyinstaller>=6"]
